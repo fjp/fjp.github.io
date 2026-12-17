@@ -2,7 +2,7 @@
 layout: single
 title:  "Taranis X9D Plus SE 2019 - OpenTX and EU-LBT/FCC Firmware"
 permalink: /projects/fpv/taranis
-excerpt: "All about the bootloader, OpenTX and firmware of the Taranis X9D Plus SE 2019."
+excerpt: "How to flash OpenTX, update the bootloader and internal module, and select EU-LBT or FCC mode on a Taranis X9D Plus SE 2019, with a note on EdgeTX."
 date: 2019-11-07 09:00:35 +0100
 categories: [fpv, quad]
 tags: [fpv, quad, race, drone, frame]

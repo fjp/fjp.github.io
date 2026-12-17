@@ -1,6 +1,7 @@
 ---
 layout: single
 title:  "Unscented Kalman Filter"
+excerpt: "The steps of the unscented Kalman filter (UKF): generating and predicting sigma points, predicting the mean and covariance, and the measurement update."
 date:   2017-10-15 17:31:41 +0200
 categories: [estimation, filter, Kalman]
 tags: [udacity, estimation, Kalman filter]

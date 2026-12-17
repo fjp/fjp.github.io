@@ -2,7 +2,7 @@
 layout: single #collection
 title: Mathematics - Lagrange Multipliers and Constrained Optimization
 permalink: /math/optimization-lagrange-multipliers
-excerpt: "lagrange multipliers and constrained optimization"
+excerpt: "How Lagrange multipliers find the maximum or minimum of a function under a constraint: the tangency condition, a worked example and the Lagrangian."
 date: 2018-08-25 15:41:35 +0200
 categories: [math, calculus, optimization]
 tags: [math, calculus, optimization, constrained]

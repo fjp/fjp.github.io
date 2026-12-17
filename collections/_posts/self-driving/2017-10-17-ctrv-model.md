@@ -1,8 +1,8 @@
 ---
 layout: single
-title:  CTRV Model
+title: "CTRV Model: Constant Turn Rate and Velocity"
 date:   2017-10-17 17:31:41 +0200
-excerpt: "A mathematical model to describe the motion of a mobile robot."
+excerpt: "The CTRV (constant turn rate and velocity) model of a vehicle: its state vector, the process model and the discrete state prediction."
 categories: [process models, model, bicycle-model]
 tags: [udacity, bicycle model]
 use_math: true
