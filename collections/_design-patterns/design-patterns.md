@@ -2,7 +2,7 @@
 layout: single #collection
 title: Design Patterns
 permalink: /design-patterns/
-excerpt: "Awesome list of Design Patterns"
+excerpt: "A guide to classifying software design patterns, with links to Strategy, Observer, Decorator, Factory, Command and Adapter, and examples of SOLID principles."
 date: 2018-08-20 15:41:35 +0200
 categories: [programming, design patterns]
 tags: [programming, design patterns, solid, books]

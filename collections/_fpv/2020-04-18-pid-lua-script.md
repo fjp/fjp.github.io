@@ -2,7 +2,7 @@
 layout: single
 title:  "Taranis X9D Plus SE 2019 - PID Tuning Lua Script"
 permalink: /projects/fpv/pid-lua-script
-excerpt: "Setting up PID Tuning via a Lua Script on the Taranis X9D Plus SE 2019."
+excerpt: "How to download, install and use the Betaflight TX Lua scripts on a Taranis X9D Plus SE 2019 to change PIDs, rates, filters and VTX channels from the radio."
 date: 2020-04-18 09:00:35 +0100
 last_modified_at: 2026-10-06
 categories: [fpv, quad]

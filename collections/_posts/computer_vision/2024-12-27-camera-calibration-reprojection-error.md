@@ -2,7 +2,7 @@
 layout: single
 title:  "Camera calibration and reprojection error"
 date:   2024-12-27 17:31:41 +0200
-excerpt: "Camera calibration and reprojection error."
+excerpt: "The reprojection error of a camera calibration: how closely projected points match the observed pixels, how to compute it, and a Python chessboard example."
 permalink: /posts/computer-vision/camera-calibration-reprojection-error/
 categories: [robotics, computer vision, algorithms]
 tags: [robotics, computer vision, python, opencv, matplotlib]

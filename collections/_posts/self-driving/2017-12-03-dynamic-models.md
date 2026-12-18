@@ -1,9 +1,9 @@
 ---
 layout: single
-title: Dynamic Models
+title: "Vehicle Dynamic Models: Tire Forces and Slip"
 date:   2017-12-03 17:19:31 +0100
 categories: [control, model, dynamic]
-excerpt: "Virtualbox on macOS"
+excerpt: "Dynamic vehicle models: longitudinal and lateral tire forces, slip angle, slip ratio and tire models such as Pacejka's magic formula."
 tags: [udacity, model, dynamic, mpc]
 use_math: true
 toc: true
